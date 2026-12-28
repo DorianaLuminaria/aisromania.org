@@ -287,3 +287,6 @@ a,#nav a,.bar .lang,.chip span,.res li>a:after,.sea.ready .word{transition:color
 /* "Supported by ENAIS" under the footer blurb */
 footer .who p.support{margin-top:.75rem}
 footer .support a{color:inherit;text-decoration:underline;text-underline-offset:.2em}
+/* ENAIS line under the About mission */
+.about .backed{margin:0;font-size:clamp(1.15rem,1.4vw,1.35rem);line-height:1.5}
+.about .backed a{color:inherit;text-decoration:underline;text-underline-offset:.2em}
