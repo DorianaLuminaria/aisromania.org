@@ -281,3 +281,6 @@ a,#nav a,.bar .lang,.chip span,.res li>a:after,.sea.ready .word{transition:color
 .prose li::marker{color:var(--red)}
 .prose a{font-weight:600}
 .legal .rules{display:flex;flex-wrap:wrap;gap:.75rem 2rem}
+
+/* Ghost button on the navy hero (shown next to Join us on Slack) */
+.hero .button.ghost,.hero .button.ghost:hover{color:#fff}
