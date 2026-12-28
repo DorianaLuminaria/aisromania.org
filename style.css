@@ -284,3 +284,6 @@ a,#nav a,.bar .lang,.chip span,.res li>a:after,.sea.ready .word{transition:color
 
 /* Ghost button on the navy hero (shown next to Join us on Slack) */
 .hero .button.ghost,.hero .button.ghost:hover{color:#fff}
+/* "Supported by ENAIS" under the footer blurb */
+footer .who p.support{margin-top:.75rem}
+footer .support a{color:inherit;text-decoration:underline;text-underline-offset:.2em}
